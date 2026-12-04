@@ -34,7 +34,7 @@ if not RUTA_LIQ.exists() or not RUTA_METAS.exists():
 # =============================
 st.markdown("""
 <div style="background-color:#E30613;padding:15px;border-radius:10px">
-<h1 style="color:white;text-align:center">📊 Dashboard Comercial venta al 26 de noviembre, CVS PLUS y encuestas al 24, – accesorio al 23</h1>
+<h1 style="color:white;text-align:center">📊 Dashboard Comercial detallado de ventas, CVS PLUS y encuestas de noviembre, – accesorio al 23</h1>
 </div>
 """, unsafe_allow_html=True)
 
@@ -720,6 +720,21 @@ def calcular_distribucion(n_asesores, cvs, nombre=None, rol=None):
         # Evelis
         elif "EVELIS" in nombre:
             return 1440 / 2400  
+
+    # ==================================================
+    # PRADO
+    # ==================================================
+
+    if cvs == "PRADO":
+
+        # Líder
+        if rol == "LIDER":
+            return 909 / 1100
+
+        # Daniel
+        elif "DANIEL" in nombre:
+            return 191 / 1100
+ 
 
     # ==================================================
     # 🔴 REGLAS NORMALES

@@ -175,7 +175,21 @@ def calcular_distribucion(n_asesores, cvs, nombre=None, rol=None):
 
         # Luisa
         elif "LUISA" in nombre:
-            return 489 / 2500  
+            return 489 / 2500 
+
+    # ==================================================
+    # PRADO
+    # ==================================================
+
+    if cvs == "PRADO":
+
+        # Líder
+        if rol == "LIDER":
+            return 909 / 1100
+
+        # Daniel
+        elif "DANIEL" in nombre:
+            return 191 / 1100 
 
 
     # ==================================================

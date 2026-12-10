@@ -663,8 +663,8 @@ def calcular_distribucion(n_asesores, cvs, nombre=None, rol=None):
         elif "JHON" in nombre:
             return 104 / 1200
 
-        # Yeilisa Fernanda
-        elif "YEILISA" in nombre:
+        # Yessica
+        elif "YESSICA" in nombre:
             return 156 / 1200
 
     # ==================================================
